@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "generated_at": "2026-11-01T13:29:28+00:00",
+  "generated_at": "2026-12-01T04:43:49+00:00",
   "location": "Jerusalén (35.235 E, 31.778 N)",
   "sources": [
     "JPL Horizons (efemérides DE440/DE441)"
@@ -318,7 +318,7 @@
       "conjunction_utc": "2026-11-09T07:02:06.909229+00:00",
       "start_evening": "2026-11-10",
       "first_day": "2026-11-11",
-      "start_sunset_utc": "2026-11-10T14:43:05.866053+00:00",
+      "start_sunset_utc": "2026-11-10T14:43:05.866420+00:00",
       "start_sunset_local": "16:43",
       "basis": "visible",
       "confidence": "confirmado",
@@ -345,7 +345,7 @@
         {
           "date": "2026-11-10",
           "status": "ok",
-          "sunset_utc": "2026-11-10T14:43:05.866053+00:00",
+          "sunset_utc": "2026-11-10T14:43:05.866420+00:00",
           "illumination_at_sunset_percent": 1.872,
           "lag_minutes": 28.4,
           "moon_age_hours": 31.89,
@@ -374,7 +374,7 @@
       "conjunction_utc": "2026-12-09T00:51:51.102991+00:00",
       "start_evening": "2026-12-10",
       "first_day": "2026-12-11",
-      "start_sunset_utc": "2026-12-10T14:35:48.614401+00:00",
+      "start_sunset_utc": "2026-12-10T14:35:48.626606+00:00",
       "start_sunset_local": "16:36",
       "basis": "visible",
       "confidence": "confirmado",
@@ -382,7 +382,7 @@
         {
           "date": "2026-12-09",
           "status": "ok",
-          "sunset_utc": "2026-12-09T14:35:37.638022+00:00",
+          "sunset_utc": "2026-12-09T14:35:37.649825+00:00",
           "illumination_at_sunset_percent": 0.441,
           "lag_minutes": 6.4,
           "moon_age_hours": 13.78,
@@ -401,7 +401,7 @@
         {
           "date": "2026-12-10",
           "status": "ok",
-          "sunset_utc": "2026-12-10T14:35:48.614401+00:00",
+          "sunset_utc": "2026-12-10T14:35:48.626606+00:00",
           "illumination_at_sunset_percent": 2.327,
           "lag_minutes": 59.7,
           "moon_age_hours": 38.17,
@@ -418,6 +418,11 @@
           }
         }
       ],
+      "pending_observation": {
+        "source": "renewedmoon.com",
+        "url": "https://renewedmoon.com/",
+        "date": "2026-12-10"
+      },
       "length_days": 30,
       "number": 10
     },
@@ -425,7 +430,7 @@
       "conjunction_utc": "2027-01-07T20:24:23.226090+00:00",
       "start_evening": "2027-01-09",
       "first_day": "2027-01-10",
-      "start_sunset_utc": "2027-01-09T14:52:37.022809+00:00",
+      "start_sunset_utc": "2027-01-09T14:52:37.040190+00:00",
       "start_sunset_local": "16:53",
       "basis": "visible",
       "confidence": "confirmado",
@@ -433,7 +438,7 @@
         {
           "date": "2027-01-08",
           "status": "ok",
-          "sunset_utc": "2027-01-08T14:51:47.292281+00:00",
+          "sunset_utc": "2027-01-08T14:51:47.309321+00:00",
           "illumination_at_sunset_percent": 0.563,
           "lag_minutes": 31.0,
           "moon_age_hours": 18.69,
@@ -452,7 +457,7 @@
         {
           "date": "2027-01-09",
           "status": "ok",
-          "sunset_utc": "2027-01-09T14:52:37.022809+00:00",
+          "sunset_utc": "2027-01-09T14:52:37.040190+00:00",
           "illumination_at_sunset_percent": 2.788,
           "lag_minutes": 87.8,
           "moon_age_hours": 43.12,
@@ -476,7 +481,7 @@
       "conjunction_utc": "2027-02-06T15:56:07.251176+00:00",
       "start_evening": "2027-02-08",
       "first_day": "2027-02-09",
-      "start_sunset_utc": "2027-02-08T15:19:35.386456+00:00",
+      "start_sunset_utc": "2027-02-08T15:19:35.416743+00:00",
       "start_sunset_local": "17:20",
       "basis": "visible",
       "confidence": "confirmado",
@@ -484,7 +489,7 @@
         {
           "date": "2027-02-07",
           "status": "ok",
-          "sunset_utc": "2027-02-07T15:18:42.073038+00:00",
+          "sunset_utc": "2027-02-07T15:18:42.102224+00:00",
           "illumination_at_sunset_percent": 0.891,
           "lag_minutes": 49.3,
           "moon_age_hours": 23.74,
@@ -503,7 +508,7 @@
         {
           "date": "2027-02-08",
           "status": "ok",
-          "sunset_utc": "2027-02-08T15:19:35.386456+00:00",
+          "sunset_utc": "2027-02-08T15:19:35.416743+00:00",
           "illumination_at_sunset_percent": 3.681,
           "lag_minutes": 104.9,
           "moon_age_hours": 48.17,
@@ -527,7 +532,7 @@
       "conjunction_utc": "2027-03-08T09:29:28.979689+00:00",
       "start_evening": "2027-03-09",
       "first_day": "2027-03-10",
-      "start_sunset_utc": "2027-03-09T15:42:50.931059+00:00",
+      "start_sunset_utc": "2027-03-09T15:42:50.978307+00:00",
       "start_sunset_local": "17:43",
       "basis": "visible",
       "confidence": "confirmado",
@@ -535,7 +540,7 @@
         {
           "date": "2027-03-08",
           "status": "ok",
-          "sunset_utc": "2027-03-08T15:42:06.813501+00:00",
+          "sunset_utc": "2027-03-08T15:42:06.858446+00:00",
           "illumination_at_sunset_percent": 0.123,
           "lag_minutes": 11.9,
           "moon_age_hours": 6.3,
@@ -554,7 +559,7 @@
         {
           "date": "2027-03-09",
           "status": "ok",
-          "sunset_utc": "2027-03-09T15:42:50.931059+00:00",
+          "sunset_utc": "2027-03-09T15:42:50.978307+00:00",
           "illumination_at_sunset_percent": 1.745,
           "lag_minutes": 69.3,
           "moon_age_hours": 30.74,
