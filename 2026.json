@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "generated_at": "2026-12-10T04:58:46+00:00",
+  "generated_at": "2026-12-10T22:52:44+00:00",
   "location": "Jerusalén (35.235 E, 31.778 N)",
   "sources": [
     "JPL Horizons (efemérides DE440/DE441)"
@@ -376,28 +376,9 @@
       "first_day": "2026-12-11",
       "start_sunset_utc": "2026-12-10T14:35:48.626606+00:00",
       "start_sunset_local": "16:36",
-      "basis": "visible",
-      "confidence": "confirmado",
+      "basis": "observado_en_israel",
+      "confidence": "observado",
       "evenings": [
-        {
-          "date": "2026-12-09",
-          "status": "ok",
-          "sunset_utc": "2026-12-09T14:35:37.649825+00:00",
-          "illumination_at_sunset_percent": 0.441,
-          "lag_minutes": 6.4,
-          "moon_age_hours": 13.78,
-          "arcv_deg": 1.19,
-          "arcl_deg": 7.611,
-          "width_arcmin": 0.1298,
-          "yallop": {
-            "q": -0.9838,
-            "code": "F"
-          },
-          "odeh": {
-            "v": -5.166,
-            "code": "D"
-          }
-        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -418,7 +399,7 @@
           }
         }
       ],
-      "pending_observation": {
+      "observation": {
         "source": "renewedmoon.com",
         "url": "https://renewedmoon.com/",
         "date": "2026-12-10"
